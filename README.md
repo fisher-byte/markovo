@@ -1,5 +1,7 @@
 # Markovo CLI and MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fisher-byte-markovo-f821742e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fisher-byte-markovo-f821742e)
+
 [Markovo](https://markovo.net) turns supported files and explicitly
 authorized public HTTPS pages into readable text, editable Word, or structured Markdown. For the
 dedicated web experience and product details, visit the
